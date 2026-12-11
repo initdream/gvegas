@@ -1,0 +1,13 @@
+BasedOnStyle: Google
+IndentWidth: 2
+TabWidth: 2
+UseTab: Never
+ColumnLimit: 100
+BreakBeforeBraces: Attach
+PointerAlignment: Right
+BinPackArguments: false
+BinPackParameters: false
+AllowShortFunctionsOnASingleLine: Empty
+MaxEmptyLinesToKeep: 1
+SpaceAfterCStyleCast: false
+IndentPPDirectives: None
